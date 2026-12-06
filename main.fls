@@ -285,10 +285,8 @@ INPUT ./sections/part2-introduction.tex
 INPUT ./sections/part2-introduction.tex
 INPUT ./sections/part2-introduction.tex
 INPUT sections/part2-introduction.tex
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei5f.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei8a.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong5f.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8a.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong53.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong87.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong67.tfm
@@ -304,14 +302,12 @@ INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/u
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong54.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong80.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong52.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong5f.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong4e.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong5b.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong4e.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8d.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong72.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong60.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong90.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8f.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong59.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7b.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong4f.tfm
@@ -325,34 +321,54 @@ INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/u
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong98.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong57.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong79.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8f.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong58.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong95.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong62.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong76.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong5c.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong65.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6b.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7e.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong96.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong9a.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8b.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong91.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6e.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong97.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong89.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong96.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong50.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6f.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong89.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong9f.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong20.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong68.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong55.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong66.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong73.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong50.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7d.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7c.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6b.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong78.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6a.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong74.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7f.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong97.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong03.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong86.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong9e.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
+INPUT d:/Program Files/tex/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/sfd/ttf2pk/UGBK.sfd
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/sfd/ttf2pk/Unicode.sfd
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong83.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong71.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong94.tfm
 INPUT ./sections/part3-theory-basis-method.tex
 INPUT ./sections/part3-theory-basis-method.tex
 INPUT ./sections/part3-theory-basis-method.tex
 INPUT ./sections/part3-theory-basis-method.tex
 INPUT sections/part3-theory-basis-method.tex
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei74.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei8b.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei57.tfm
@@ -360,13 +376,7 @@ INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/un
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei4e.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei65.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei6c.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong78.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong8c.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7e.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7c.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong6a.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong83.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong7f.tfm
 INPUT ./sections/part4-result-discussion.tex
 INPUT ./sections/part4-result-discussion.tex
 INPUT ./sections/part4-result-discussion.tex
@@ -379,11 +389,7 @@ INPUT ./sections/part5-conclusion.tex
 INPUT ./sections/part5-conclusion.tex
 INPUT ./sections/part5-conclusion.tex
 INPUT sections/part5-conclusion.tex
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
-INPUT d:/Program Files/tex/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/sfd/ttf2pk/UGBK.sfd
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/sfd/ttf2pk/Unicode.sfd
+INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong98.tfm
 INPUT ./sections/part6-reference.tex
 INPUT ./sections/part6-reference.tex
 INPUT ./sections/part6-reference.tex
@@ -392,7 +398,6 @@ INPUT sections/part6-reference.tex
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei53.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei80.tfm
 INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unihei/unihei73.tfm
-INPUT d:/Program Files/tex/texlive/2026/texmf-dist/fonts/tfm/zhmetrics/unisong/unisong98.tfm
 INPUT main.aux
 INPUT ./main.out
 INPUT ./main.out
@@ -400,8 +405,6 @@ INPUT c:/Windows/Fonts/simhei.ttf
 INPUT c:/Windows/Fonts/simhei.ttf
 INPUT c:/Windows/Fonts/simhei.ttf
 INPUT c:/Windows/Fonts/simsun.ttc
-INPUT c:/Windows/Fonts/simsun.ttc
-INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simhei.ttf
 INPUT c:/Windows/Fonts/simhei.ttf
 INPUT c:/Windows/Fonts/simhei.ttf
@@ -434,8 +437,15 @@ INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
-INPUT c:/Windows/Fonts/simhei.ttf
-INPUT c:/Windows/Fonts/simhei.ttf
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
+INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
 INPUT c:/Windows/Fonts/simsun.ttc
