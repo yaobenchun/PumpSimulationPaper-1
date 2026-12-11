@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  11 DEC 2026 15:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  11 DEC 2026 15:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -437,37 +437,56 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count311
 \@lastruleclass=\count312
 \@thisrulewidth=\dimen183
+) (d:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+ (d:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen184
+\ar@mcellbox=\box57
+\extrarowheight=\dimen185
+\NC@list=\toks26
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box58
+)
+\TX@col@width=\dimen186
+\TX@old@table=\dimen187
+\TX@old@col=\dimen188
+\TX@target=\dimen189
+\TX@delta=\dimen190
+\TX@cols=\count313
+\TX@ftn=\toks27
 ) (d:/texlive/2026/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count313
-\float@exts=\toks26
-\float@box=\box57
-\@float@everytoks=\toks27
-\@floatcapt=\box58
+\c@float@type=\count314
+\float@exts=\toks28
+\float@box=\box59
+\@float@everytoks=\toks29
+\@floatcapt=\box60
 ) (d:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
-\f@nch@headwidth=\skip56
-\f@nch@offset@elh=\skip57
-\f@nch@offset@erh=\skip58
-\f@nch@offset@olh=\skip59
-\f@nch@offset@orh=\skip60
-\f@nch@offset@elf=\skip61
-\f@nch@offset@erf=\skip62
-\f@nch@offset@olf=\skip63
-\f@nch@offset@orf=\skip64
-\f@nch@height=\skip65
-\f@nch@footalignment=\skip66
-\f@nch@widthL=\skip67
-\f@nch@widthC=\skip68
-\f@nch@widthR=\skip69
-\@temptokenb=\toks28
+\f@nch@headwidth=\skip58
+\f@nch@offset@elh=\skip59
+\f@nch@offset@erh=\skip60
+\f@nch@offset@olh=\skip61
+\f@nch@offset@orh=\skip62
+\f@nch@offset@elf=\skip63
+\f@nch@offset@erf=\skip64
+\f@nch@offset@olf=\skip65
+\f@nch@offset@orf=\skip66
+\f@nch@height=\skip67
+\f@nch@footalignment=\skip68
+\f@nch@widthL=\skip69
+\f@nch@widthC=\skip70
+\f@nch@widthR=\skip71
+\@temptokenb=\toks30
 ) (d:/texlive/2026/texmf-dist/tex/latex/abstract/abstract.sty
 Package: abstract 2009/06/08 v1.2a configurable abstracts
-\abstitleskip=\skip70
-\absleftindent=\skip71
-\absrightindent=\skip72
-\absparindent=\skip73
-\absparsep=\skip74
+\abstitleskip=\skip72
+\absleftindent=\skip73
+\absrightindent=\skip74
+\absparindent=\skip75
+\absparsep=\skip76
 ) (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
  (d:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
@@ -497,16 +516,16 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
  (d:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count314
+\c@section@level=\count315
 ) (d:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count315
+\etb@tempcnta=\count316
 ) (d:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
-\@linkdim=\dimen184
-\Hy@linkcounter=\count316
-\Hy@pagecounter=\count317
+\@linkdim=\dimen191
+\Hy@linkcounter=\count317
+\Hy@pagecounter=\count318
  (d:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
 File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
@@ -514,7 +533,7 @@ Now handling font encoding PD1 ...
 ) (d:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count318
+\Hy@SavedSpaceFactor=\count319
  (d:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
 File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
@@ -528,21 +547,21 @@ Package hyperref Info: Plain pages OFF on input line 4216.
 Package hyperref Info: Backreferencing OFF on input line 4221.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4468.
-\c@Hy@tempcnt=\count319
+\c@Hy@tempcnt=\count320
  (d:/texlive/2026/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4807.
-\XeTeXLinkMargin=\dimen185
+\XeTeXLinkMargin=\dimen192
  (d:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
  (d:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
-\Fld@menulength=\count320
-\Field@Width=\dimen186
-\Fld@charsize=\dimen187
+\Fld@menulength=\count321
+\Field@Width=\dimen193
+\Fld@charsize=\dimen194
 Package hyperref Info: Hyper figures OFF on input line 6084.
 Package hyperref Info: Link nesting OFF on input line 6089.
 Package hyperref Info: Hyper index ON on input line 6092.
@@ -550,15 +569,15 @@ Package hyperref Info: backreferencing OFF on input line 6099.
 Package hyperref Info: Link coloring OFF on input line 6104.
 Package hyperref Info: Link coloring with OCG OFF on input line 6109.
 Package hyperref Info: PDF/A mode OFF on input line 6114.
-\Hy@abspage=\count321
-\c@Item=\count322
-\c@Hfootnote=\count323
+\Hy@abspage=\count322
+\c@Item=\count323
+\c@Hfootnote=\count324
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
  (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
 File: hpdftex.def 2026-01-29 v7.01p Hyperref driver for pdfTeX
-\Fld@listcount=\count324
-\c@bookmark@seq@number=\count325
+\Fld@listcount=\count325
+\c@bookmark@seq@number=\count326
  (d:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
  (d:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
@@ -566,7 +585,7 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
-\Hy@SectionHShift=\skip75
+\Hy@SectionHShift=\skip77
 ) (d:/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.sty
 Package: subfiles 2020/11/14 v2.2 Multi-file projects (package)
  (d:/texlive/2026/texmf-dist/tex/latex/import/import.sty
@@ -578,88 +597,88 @@ File: UTF8.chr 2021/10/16 4.8.5
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C00/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C05/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C09/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C10/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C20/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C19/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C40/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C42/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C43/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C50/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C52/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C49/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C60/mj/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C61/mj/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C63/mj/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C64/mj/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C65/mj/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C70/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C31/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C32/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C33/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C34/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C35/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C36/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C37/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C80/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C81/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C01/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C11/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C21/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C41/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for C62/song/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 37.
-LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C00/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C05/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C09/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C10/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C20/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C19/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C40/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C42/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C43/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C50/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C52/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C49/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C60/mj/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C61/mj/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C63/mj/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C64/mj/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C65/mj/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C70/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C31/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C32/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C33/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C34/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C35/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C36/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C37/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C80/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C81/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C01/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C11/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C21/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C41/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for C62/song/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -697,36 +716,37 @@ LaTeX Font Info:    ... okay on input line 37.
 
 (d:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count326
-\scratchdimen=\dimen188
-\scratchbox=\box59
-\nofMPsegments=\count327
-\nofMParguments=\count328
-\everyMPshowfont=\toks29
-\MPscratchCnt=\count329
-\MPscratchDim=\dimen189
-\MPnumerator=\count330
-\makeMPintoPDFobject=\count331
-\everyMPtoPDFconversion=\toks30
+\scratchcounter=\count327
+\scratchdimen=\dimen195
+\scratchbox=\box61
+\nofMPsegments=\count328
+\nofMParguments=\count329
+\everyMPshowfont=\toks31
+\MPscratchCnt=\count330
+\MPscratchDim=\dimen196
+\MPnumerator=\count331
+\makeMPintoPDFobject=\count332
+\everyMPtoPDFconversion=\toks32
 ) (d:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (d:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-Package hyperref Info: Link coloring OFF on input line 37.
+Package hyperref Info: Link coloring OFF on input line 38.
+ (./main.out) (./main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
 
-LaTeX Font Info:    Trying to load font information for C70+rm on input line 40.
+LaTeX Font Info:    Trying to load font information for C70+rm on input line 41.
  (d:/texlive/2026/texmf-dist/tex/latex/ctex/fd/c70rm.fd
 File: c70rm.fd 2022/07/14 v2.5.10 Chinese font definition (CTEX)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 40.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 41.
  (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 40.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 41.
  (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (./sections/part1-abstract.tex
@@ -759,289 +779,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [2]) (./sections/part3-theory-basis-method.tex
 
-LaTeX Warning: Reference `tab:geometry' on page 3 undefined on input line 16.
-
-
-./sections/part3-theory-basis-method.tex:21: LaTeX Error: Environment tabularx undefined.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.21   \begin{tabularx}
-                       {0.86\linewidth}{Ycc}
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./sections/part3-theory-basis-method.tex:21: Missing number, treated as zero.
-<to be read again> 
-                   }
-l.21   \begin{tabularx}{0.86\linewidth}
-                                       {Ycc}
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:21: Illegal unit of measure (pt inserted).
-<to be read again> 
-                   }
-l.21   \begin{tabularx}{0.86\linewidth}
-                                       {Ycc}
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:22: Misplaced \noalign.
-\toprule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
-l.22     \toprule
-                 
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:23: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.23     参数 &
-                  符号 & 数值 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:23: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.23     参数 & 符号 &
-                           数值 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:24: Misplaced \noalign.
-\midrule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
-l.24     \midrule
-                 
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:25: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.25     转子外径 &
-                        $D$ & $\RotorDiameter\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:25: Misplaced alignment tab character &.
-l.25     转子外径 & $D$ &
-                              $\RotorDiameter\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:26: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.26     导程 &
-                  $H$ & $\RotorLead\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:26: Misplaced alignment tab character &.
-l.26     导程 & $H$ &
-                        $\RotorLead\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:27: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.27     有效工作长度 &
-                              $L$ & $\RotorLength\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:27: Misplaced alignment tab character &.
-l.27     有效工作长度 & $L$ &
-                                    $\RotorLength\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:28: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.28     转子头数 &
-                        $z$ & 1 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:28: Misplaced alignment tab character &.
-l.28     转子头数 & $z$ &
-                              1 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:29: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.29     径向间隙 &
-                        $\delta_r$ & $\RadialGap\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:29: Misplaced alignment tab character &.
-l.29     径向间隙 & $\delta_r$ &
-                                     $\RadialGap\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:30: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.30     齿侧间隙 &
-                        $\delta_f$ & $\FlankGap\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:30: Misplaced alignment tab character &.
-l.30     齿侧间隙 & $\delta_f$ &
-                                     $\FlankGap\ \mathrm{mm}$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:31: Misplaced \noalign.
-\bottomrule ->\noalign 
-                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
-l.31     \bottomrule
-                    
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-
-./sections/part3-theory-basis-method.tex:32: LaTeX Error: \begin{table} on input line 18 ended by \end{tabularx}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.32   \end{tabularx}
-                     
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./sections/part3-theory-basis-method.tex:39: Undefined control sequence.
-l.39   \figplaceholder
-                      {34mm}{实际结构及计算域图预留位置\\[0.6em]
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
-<argument> \TheoreticalDisplacement 
-                                    
-l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
-                                                  \ \mathrm{m^3/r}$，对应...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
-<argument> ...oice@false \TheoreticalDisplacement 
-                                                  
-l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
-                                                  \ \mathrm{m^3/r}$，对应...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
-<argument> ...oice@false \TheoreticalDisplacement 
-                                                  
-l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
-                                                  \ \mathrm{m^3/r}$，对应...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
-<argument> ...oice@false \TheoreticalDisplacement 
-                                                  
-l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
-                                                  \ \mathrm{m^3/r}$，对应...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
 (fancyhdr)                \setlength{\headheight}{13.59999pt}.
@@ -1050,211 +787,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [3]
 
-LaTeX Warning: Citation `ansysdynamic2024' on page 4 undefined on input line 61.
-
-./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
-l.64   +\int_{\partial V(t)}\rho(\vect
-                                       u-\vect u_g)\cdot\vect n\,\dd A=0,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
-l.64   +\int_{\partial V(t)}\rho(\vect u-\vect
-                                               u_g)\cdot\vect n\,\dd A=0,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
-l.64 ...ial V(t)}\rho(\vect u-\vect u_g)\cdot\vect
-                                                   n\,\dd A=0,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:70: Undefined control sequence.
-l.70     \frac{\dd}{\dd t}\int_{V(t)}\rho\vect
-                                               u\,\dd V
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:71: Undefined control sequence.
-l.71     &+\int_{\partial V(t)}\rho\vect
-                                         u
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
-l.72        \big[(\vect
-                        u-\vect u_g)\cdot\vect n\big]\,\dd A\\
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
-l.72        \big[(\vect u-\vect
-                                u_g)\cdot\vect n\big]\,\dd A\\
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
-l.72        \big[(\vect u-\vect u_g)\cdot\vect
-                                               n\big]\,\dd A\\
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
-l.73     &=\int_{\partial V(t)}(-p\vect
-                                        I+\vect\tau_{\mathrm{eff}})\cdot\vec...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
-l.73     &=\int_{\partial V(t)}(-p\vect I+\vect
-                                               \tau_{\mathrm{eff}})\cdot\vec...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
-l.73 ...vect I+\vect\tau_{\mathrm{eff}})\cdot\vect
-                                                   n\,\dd A
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:74: Undefined control sequence.
-l.74        +\int_{V(t)}\vect
-                              f_b\,\dd V .
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
-<recently read> \vect 
-                      
-l.78 式中，$\rho$ 为流体密度，$\vect
-                                              u$ 为流体速度，$\vect u_...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
-<recently read> \vect 
-                      
-l.78 ...��度，$\vect u$ 为流体速度，$\vect
-                                                   u_g$ 为控制面网格�...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
-<recently read> \vect 
-                      
-l.78 ...ect u_g$ 为控制面网格速度，$\vect
-                                                   n$ 为外法向单位矢�...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
-<recently read> \vect 
-                      
-l.78 ...��向单位矢量，$p$ 为静压，$\vect
-                                                   I$ 为单位张量，$\ve...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
-<recently read> \vect 
-                      
-l.78 ...��压，$\vect I$ 为单位张量，$\vect
-                                                   f_b$ 为体力密度。
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:79: Undefined control sequence.
-<recently read> \vect 
-                      
-l.79 对流通量采用 $\vect
-                               u-\vect u_g$，表示流体相对移动控制...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:79: Undefined control sequence.
-l.79 对流通量采用 $\vect u-\vect
-                                       u_g$，表示流体相对移动控制...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:81: Undefined control sequence.
-l.81 ...ac{\dd V}{\dd t}=\int_{\partial V(t)}\vect
-                                                   u_g\cdot\vect n\,\dd A,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:81: Undefined control sequence.
-l.81 ...t}=\int_{\partial V(t)}\vect u_g\cdot\vect
-                                                   n\,\dd A,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
-LaTeX Warning: Citation `ansysdynamic2024' on page 4 undefined on input line 84.
+LaTeX Warning: Citation `ansysdynamic2024' on page 4 undefined on input line 66.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1265,468 +798,20 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [4]
 
-LaTeX Warning: Citation `menter1994' on page 5 undefined on input line 87.
-
-./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
-l.89   \vect
-            \tau_{\mathrm{eff}}=2(\mu+\mu_t)\vect S-\frac{2}{3}\rho k\vect I,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
-l.89   \vect\tau_{\mathrm{eff}}=2(\mu+\mu_t)\vect
-                                                  S-\frac{2}{3}\rho k\vect I,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
-l.89 ...2(\mu+\mu_t)\vect S-\frac{2}{3}\rho k\vect
-                                                   I,
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
-l.91   \vect
-             S=\frac{1}{2}\big[\nabla\vect u+(\nabla\vect u)^{\mathrm T}\big],
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
-l.91   \vect S=\frac{1}{2}\big[\nabla\vect
-                                           u+(\nabla\vect u)^{\mathrm T}\big],
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
-l.91 ...\frac{1}{2}\big[\nabla\vect u+(\nabla\vect
-                                                   u)^{\mathrm T}\big],
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:94: Undefined control sequence.
-<recently read> \vect 
-                      
-l.94 ...��动力黏度，$k$ 为湍动能，$\vect
-                                                   S$ 为应变率张量。�...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
+LaTeX Warning: Citation `ansysdynamic2024' on page 5 undefined on input line 89.
 
 
-LaTeX Warning: Citation `ansyssst2025' on page 5 undefined on input line 96.
-
-./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
-<argument> ...partial t}+\nabla \cdot (\rho \vect 
-                                                  u k) &=\nabla \cdot (\Gamm...
-l.104 \end{align}
-                 
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
-<argument> ...partial t}+\nabla \cdot (\rho \vect 
-                                                  u\omega ) &=\nabla \cdot (...
-l.104 \end{align}
-                 
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
-<argument> ...partial t}+\nabla \cdot (\rho \vect 
-                                                  u k) &=\nabla \cdot (\Gamm...
-l.104 \end{align}
-                 
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
-<argument> ...partial t}+\nabla \cdot (\rho \vect 
-                                                  u\omega ) &=\nabla \cdot (...
-l.104 \end{align}
-                 
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
+LaTeX Warning: Citation `menter1994' on page 5 undefined on input line 92.
 
 
-LaTeX Warning: Reference `eq:ale-mass' on page 5 undefined on input line 105.
+LaTeX Warning: Citation `ansyssst2025' on page 5 undefined on input line 101.
 
 
-LaTeX Warning: Reference `eq:gcl' on page 5 undefined on input line 105.
-
-
-LaTeX Warning: Reference `tab:fluid-properties' on page 5 undefined on input line 112.
-
-
-./sections/part3-theory-basis-method.tex:117: LaTeX Error: Environment tabularx undefined.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.117   \begin{tabularx}
-                        {\linewidth}{Yccc}
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./sections/part3-theory-basis-method.tex:117: Missing number, treated as zero.
-<to be read again> 
-                   }
-l.117   \begin{tabularx}{\linewidth}
-                                    {Yccc}
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:117: Illegal unit of measure (pt inserted).
-<to be read again> 
-                   }
-l.117   \begin{tabularx}{\linewidth}
-                                    {Yccc}
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:118: Misplaced \noalign.
-\toprule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
-l.118     \toprule
-                  
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.119     介质 &
-                   密度/$(\mathrm{kg/m^3})$ & 动力黏度/$(\mathrm{mPa\c...
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
-l.119     介质 & 密度/$(\mathrm{kg/m^3})$ &
-                                                动力黏度/$(\mathrm{mPa\c...
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
-l.119 ... & 动力黏度/$(\mathrm{mPa\cdot s})$ &
-                                                   $Re_D$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:120: Misplaced \noalign.
-\midrule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
-l.120     \midrule
-                  
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.121     水 &
-                1000 & 1 & $2.36\times10^5$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
-l.121     水 & 1000 &
-                       1 & $2.36\times10^5$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
-l.121     水 & 1000 & 1 &
-                           $2.36\times10^5$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.122     油 &
-                889 & 150 & $1.40\times10^3$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
-l.122     油 & 889 &
-                      150 & $1.40\times10^3$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
-l.122     油 & 889 & 150 &
-                            $1.40\times10^3$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.123     油 &
-                889 & 300 & $7.00\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
-l.123     油 & 889 &
-                      300 & $7.00\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
-l.123     油 & 889 & 300 &
-                            $7.00\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.124     油 &
-                889 & 1000 & $2.10\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
-l.124     油 & 889 &
-                      1000 & $2.10\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
-l.124     油 & 889 & 1000 &
-                             $2.10\times10^2$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.125     油 &
-                889 & 3000 & $7.00\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
-l.125     油 & 889 &
-                      3000 & $7.00\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
-l.125     油 & 889 & 3000 &
-                             $7.00\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.126     油 &
-                889 & 5000 & $4.20\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
-l.126     油 & 889 &
-                      5000 & $4.20\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
-l.126     油 & 889 & 5000 &
-                             $4.20\times10^1$ \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:127: Misplaced \noalign.
-\bottomrule ->\noalign 
-                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
-l.127     \bottomrule
-                     
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-
-./sections/part3-theory-basis-method.tex:128: LaTeX Error: \begin{table} on input line 114 ended by \end{tabularx}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.128   \end{tabularx}
-                      
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
-l.134   \vect
-              u_{w,i}=\vect\Omega_i\times(\vect x-\vect x_{c,i}),
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
-l.134   \vect u_{w,i}=\vect
-                           \Omega_i\times(\vect x-\vect x_{c,i}),
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
-l.134   \vect u_{w,i}=\vect\Omega_i\times(\vect
-                                                x-\vect x_{c,i}),
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
-l.134 ...u_{w,i}=\vect\Omega_i\times(\vect x-\vect
-                                                   x_{c,i}),
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:135: Undefined control sequence.
-l.135   \qquad |\vect
-                     \Omega_i|=\frac{2\pi n}{60}=50\pi\ \mathrm{rad/s},
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
+Overfull \hbox (4.97845pt too wide) in paragraph at lines 142--144
+\C70/rm/m/n/12/51 v \C70/rm/m/n/12/4e -|\C70/rm/m/n/12/ff ^^L| $[][]$ \C70/rm/m/n/12/4e : \C70/rm/m/n/12/7b , $\OML/cmm/m/it/12 i$ \C70/rm/m/n/12/4e * \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/8f t \C70/rm/m/n/12/7e � \C70/rm/m/n/12/4e 
+ \C70/rm/m/n/12/76 � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n|\C70/rm/m/n/12/30 ^^B| \C70/rm/m/n/12/4e � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/76 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n \C70/rm/m/n/12/5b � \C70/rm/m/n/12/4e I \C70/rm/m/n/12/76 � \C70/rm/m/n/12/4f M $\OML/cmm/m/it/12 ^^R \OT1/cmr/m/n/12 = [](
+\OML/cmm/m/it/12 t \OT1/cmr/m/n/12 +
+ []
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1736,49 +821,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [5]
-./sections/part3-theory-basis-method.tex:138: Undefined control sequence.
-<recently read> \vect 
-                      
-l.138 其中，$\vect
-                      x_{c,i}$ 为第 $i$ 个转子轴线上的参考位置�...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
+
+LaTeX Warning: Citation `ansysboundary2025' on page 6 undefined on input line 154.
 
 
-Overfull \hbox (3.74716pt too wide) in paragraph at lines 137--139
-\C70/rm/m/n/12/51 v \C70/rm/m/n/12/4e -|\C70/rm/m/n/12/ff ^^L| $\OML/cmm/m/it/12 x[]$ \C70/rm/m/n/12/4e : \C70/rm/m/n/12/7b , $\OML/cmm/m/it/12 i$ \C70/rm/m/n/12/4e * \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/8f t \C70/rm/m/n/12/7e � \C70/rm/m/n/12/4e 
- \C70/rm/m/n/12/76 � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n|\C70/rm/m/n/12/30 ^^B| \C70/rm/m/n/12/4e � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/76 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n \C70/rm/m/n/12/5b � \C70/rm/m/n/12/4e I \C70/rm/m/n/12/76 � \C70/rm/m/n/12/4f M $\OML/cmm/m/it/12 ^^R \OT1/cmr/m/n/12 = [](
-\OML/cmm/m/it/12 t \OT1/cmr/m/n/12 +
- []
+LaTeX Warning: Citation `ansysboundary2025' on page 6 undefined on input line 161.
 
 
-LaTeX Warning: Citation `ansysboundary2025' on page 6 undefined on input line 149.
-
-
-LaTeX Warning: Citation `ansysboundary2025' on page 6 undefined on input line 156.
-
-
-LaTeX Warning: Reference `tab:cases' on page 6 undefined on input line 169.
-
-./sections/part3-theory-basis-method.tex:169: Undefined control sequence.
-l.169 ...具体工程或试验取值来源为\todo
-                                                  {补入所依据的设计�...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
-Overfull \hbox (11.39253pt too wide) in paragraph at lines 169--170
-\C70/rm/m/n/12/5e � \C70/rm/m/n/12/67 a \C70/rm/m/n/12/4e �  \C70/rm/m/n/12/96 � \C70/rm/m/n/12/8d ^^_ \C70/rm/m/n/12/8f } \C70/rm/m/n/12/58 � \C70/rm/m/n/12/52 � \C70/rm/m/n/12/76 � \C70/rm/m/n/12/63 � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/54 � \C70/rm/m/n/12/5e �|\C70/rm/m/n/12/ff ^^[| $\OT1/cmr/m/n/12 150$--$3000 []$ \C70/rm/m/n/12/6c � \C70/rm/m/n/12/5d � \C70/rm/m/n/12/51 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/76 � $\OT1/cmr/m/n/12 2\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5$--$7\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$|\C70/rm/m/n/12/ff ^^L| $\OT1/cmr/m/n/12 5000 []$
- []
-
-
-Overfull \hbox (0.33388pt too wide) in paragraph at lines 169--170
+Overfull \hbox (0.33388pt too wide) in paragraph at lines 174--175
 \C70/rm/m/n/12/5d � \C70/rm/m/n/12/51 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/76 � $\OT1/cmr/m/n/12 3\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 0$--$6\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$|\C70/rm/m/n/12/ff ^^L| \C70/rm/m/n/12/75 ( \C70/rm/m/n/12/4e � \C70/rm/m/n/12/6b � \C70/rm/m/n/12/8f � \C70/rm/m/n/12/4e - \C70/rm/m/n/12/9a � \C70/rm/m/n/12/8d ^^_ \C70/rm/m/n/12/8f } \C70/rm/m/n/12/4e  \C70/rm/m/n/12/76 � \C70/rm/m/n/12/63 � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/4f � \C70/rm/m/n/12/63 ^^A \C70/rm/m/n/12/54 � \C70/rm/m/n/12/52 � \C70/rm/m/n/12/73 � \C70/rm/m/n/12/53 � ^^V|\C70/rm/m/n/12/30 ^^B| \C70/rm/m/n/12/54 ^^D \C70/rm/m/n/12/7e � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/75 ( $\OT1/cmr/m/n/12 0\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$
  []
 
@@ -1791,447 +841,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [6]
 
-./sections/part3-theory-basis-method.tex:174: LaTeX Error: Environment tabularx undefined.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.174   \begin{tabularx}
-                        {\linewidth}{Ycccc}
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-./sections/part3-theory-basis-method.tex:174: Missing number, treated as zero.
-<to be read again> 
-                   }
-l.174   \begin{tabularx}{\linewidth}
-                                    {Ycccc}
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:174: Illegal unit of measure (pt inserted).
-<to be read again> 
-                   }
-l.174   \begin{tabularx}{\linewidth}
-                                    {Ycccc}
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
-./sections/part3-theory-basis-method.tex:175: Misplaced \noalign.
-\toprule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
-l.175     \toprule
-                  
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.176     介质 &
-                   黏度/$(\mathrm{mPa\cdot s})$ & 名义压差/$\mathrm{MP...
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
-l.176 ...介质 & 黏度/$(\mathrm{mPa\cdot s})$ &
-                                                   名义压差/$\mathrm{MPa...
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
-l.176 ...cdot s})$ & 名义压差/$\mathrm{MPa}$ &
-                                                   步长/$\mathrm{MPa}$ & �...
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
-l.176 .../$\mathrm{MPa}$ & 步长/$\mathrm{MPa}$ &
-                                                   工况数 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:177: Misplaced \noalign.
-\midrule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
-l.177     \midrule
-                  
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.178     水 &
-                1 & $0.5$--$4.0$ & 0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
-l.178     水 & 1 &
-                    $0.5$--$4.0$ & 0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
-l.178     水 & 1 & $0.5$--$4.0$ &
-                                   0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
-l.178     水 & 1 & $0.5$--$4.0$ & 0.5 &
-                                         8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.179     油 &
-                150 & $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
-l.179     油 & 150 &
-                      $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
-l.179     油 & 150 & $2.5$--$7.5$ &
-                                     0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
-l.179     油 & 150 & $2.5$--$7.5$ & 0.5 &
-                                           11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.180     油 &
-                300 & $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
-l.180     油 & 300 &
-                      $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
-l.180     油 & 300 & $2.5$--$7.5$ &
-                                     0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
-l.180     油 & 300 & $2.5$--$7.5$ & 0.5 &
-                                           11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.181     油 &
-                1000 & $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
-l.181     油 & 1000 &
-                       $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
-l.181     油 & 1000 & $2.5$--$7.5$ &
-                                      0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
-l.181     油 & 1000 & $2.5$--$7.5$ & 0.5 &
-                                            11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.182     油 &
-                3000 & $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
-l.182     油 & 3000 &
-                       $2.5$--$7.5$ & 0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
-l.182     油 & 3000 & $2.5$--$7.5$ &
-                                      0.5 & 11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
-l.182     油 & 3000 & $2.5$--$7.5$ & 0.5 &
-                                            11 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.183     油 &
-                5000 & $3.0$--$6.5$ & 0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
-l.183     油 & 5000 &
-                       $3.0$--$6.5$ & 0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
-l.183     油 & 5000 & $3.0$--$6.5$ &
-                                      0.5 & 8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
-l.183     油 & 5000 & $3.0$--$6.5$ & 0.5 &
-                                            8 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:184: Misplaced \noalign.
-\midrule ->\noalign 
-                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
-l.184     \midrule
-                  
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
-<recently read> &
-                 
-l.185     合计 &
-                   --- & --- & --- & 60 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
-l.185     合计 & --- &
-                         --- & --- & 60 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
-l.185     合计 & --- & --- &
-                               --- & 60 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
-l.185     合计 & --- & --- & --- &
-                                     60 \\
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
-./sections/part3-theory-basis-method.tex:186: Misplaced \noalign.
-\bottomrule ->\noalign 
-                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
-l.186     \bottomrule
-                     
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-
-./sections/part3-theory-basis-method.tex:187: LaTeX Error: \begin{table} on input line 171 ended by \end{tabularx}.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.187   \end{tabularx}
-                      
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
 (fancyhdr)                \setlength{\headheight}{13.59999pt}.
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[7]
-./sections/part3-theory-basis-method.tex:217: Undefined control sequence.
-l.217   Q(t)=\int_{A_{\mathrm{out}}}\vect
-                                          u\cdot\vect n\,\dd A.
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-./sections/part3-theory-basis-method.tex:217: Undefined control sequence.
-l.217 ...=\int_{A_{\mathrm{out}}}\vect u\cdot\vect
-                                                   n\,\dd A.
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-) (./sections/part4-result-discussion.tex) (./sections/part5-conclusion.tex) (./sections/part6-reference.tex)
+[7]) (./sections/part4-result-discussion.tex) (./sections/part5-conclusion.tex) (./sections/part6-reference.tex)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2248,31 +864,22 @@ L3 programming layer <2022/07/14>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  3A7A2AFF9D5C28F8058B632BE56732A9;1911.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 3A7A2AFF9D5C28F8058B632BE56732A9;1911.
  ) 
 Here is how much of TeX's memory you used:
- 16873 strings out of 467524
- 284406 string characters out of 5423188
- 693977 words of memory out of 5000000
- 45149 multiletter control sequences out of 15000+600000
- 696756 words of font info for 294 fonts, out of 8000000 for 9000
+ 17050 strings out of 467524
+ 287112 string characters out of 5423188
+ 699253 words of memory out of 5000000
+ 45306 multiletter control sequences out of 15000+600000
+ 700293 words of font info for 306 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 78i,12n,92p,1752b,484s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (8 pages, 706157 bytes).
+ 78i,12n,92p,1752b,488s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (8 pages, 716399 bytes).
 PDF statistics:
- 731 PDF objects out of 1000 (max. 8388607)
- 491 compressed objects within 5 object streams
+ 791 PDF objects out of 1000 (max. 8388607)
+ 548 compressed objects within 6 object streams
  49 named destinations out of 1000 (max. 500000)
- 309 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 437 words of extra memory for PDF output out of 10000 (max. 10000000)
 

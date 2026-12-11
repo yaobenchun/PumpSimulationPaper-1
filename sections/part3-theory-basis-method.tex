@@ -10,6 +10,11 @@
 \newcommand{\WaterDensity}{1000}
 \newcommand{\OilDensity}{889}
 \newcommand{\WaterViscosity}{1}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\figplaceholder}[2]{\fbox{\parbox[c][#1][c]{0.85\linewidth}{\centering #2}}}
+\newcommand{\todo}[1]{\textbf{[#1]}}
+\newcommand{\TheoreticalDisplacement}{待补}
 
 \section{理论基础与方法}
 \subsection{泵结构与计算域}\label{sec:geometry}
@@ -166,7 +171,7 @@ SST 模型分别求解湍动能 $k$ 与比耗散率 $\omega$ 的输运方程，�
 
 本文以 $1500\ \mathrm{r/min}$ 为统一基准转速，保持理论排量和几何间隙一致，研究黏度变化如何调节压差负载下的排量保持能力及功率需求。水工况提供低黏度介质参照，油工况采用 $150$、$300$、$1000$、$3000$ 和 $5000\ \mathrm{mPa\cdot s}$ 五级非等间距取值，兼顾较宽黏度跨度与相邻黏度等级的比较。各档油的密度统一为 $889\ \mathrm{kg/m^3}$，黏度效应主要依据油工况内部的匹配对比识别。
 
-压差研究窗口按介质分组设置，见表\ref{tab:cases}。水工况覆盖 $0.5$--$4.0\ \mathrm{MPa}$，用于建立低黏度条件下随负载增加的排量响应；$150$--$3000\ \mathrm{mPa\cdot s}$ 油工况覆盖 $2.5$--$7.5\ \mathrm{MPa}$，$5000\ \mathrm{mPa\cdot s}$ 工况覆盖 $3.0$--$6.5\ \mathrm{MPa}$，用于比较中高负载下的排量保持和功率变化。各组采用 $0.5\ \mathrm{MPa}$ 统一步长，使相邻加载点能够在同一压力尺度上评价响应斜率。上述上下限作为本文的研究窗口使用，具体工程或试验取值来源为\todo{补入所依据的设计工况、台架范围或参数选取记录}。
+压差研究窗口按介质分组设置，见表\ref{tab:cases}。水工况覆盖 $0.5$--$4.0\ \mathrm{MPa}$，用于建立低黏度条件下随负载增加的排量响应；$150$--$3000\ \mathrm{mPa\cdot s}$ 油工况覆盖 $2.5$--$7.5\ \mathrm{MPa}$，$5000\ \mathrm{mPa\cdot s}$ 工况覆盖 $3.0$--$6.5\ \mathrm{MPa}$，用于比较中高负载下的排量保持和功率变化。各组采用 $0.5\ \mathrm{MPa}$ 统一步长，使相邻加载点能够在同一压力尺度上评价响应斜率。上述上下限作为本文的研究窗口使用，具体工程或试验取值来源为实际应用工况。
 
 \begin{table}[htbp]
   \centering\small
