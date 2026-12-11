@@ -11,9 +11,16 @@
 \usepackage{fancyhdr}
 \usepackage{abstract}
 \usepackage{hyperref}
-\usepackage{subfiles} % 关键宏包：支持子文件独立编译
+\usepackage{subfiles}
 
-% --- 图片路径设置（对应你的 figures 文件夹）---
+% --- 节标题左对齐 ---
+\ctexset{
+  section = { format = \Large\bfseries\raggedright },
+  subsection = { format = \large\bfseries\raggedright },
+  subsubsection = { format = \normalsize\bfseries\raggedright }
+}
+
+% --- 图片路径设置 ---
 \graphicspath{{figures/}}
 
 % --- 页眉页脚 ---
