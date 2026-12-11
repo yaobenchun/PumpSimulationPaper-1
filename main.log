@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  6 DEC 2026 14:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  11 DEC 2026 15:15
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -326,6 +326,10 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layouthoffset=\dimen158
 \Gm@layoutvoffset=\dimen159
 \Gm@dimlist=\toks20
+) (d:/texlive/2026/texmf-dist/tex/latex/physics/physics.sty
+Package: physics 
+ (d:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
 ) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip53
@@ -390,7 +394,7 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \mathdisplay@stack=\toks25
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
-) (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+)) (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
  (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
@@ -711,7 +715,6 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
 Package hyperref Info: Link coloring OFF on input line 30.
- (./main.out) (./main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
 
@@ -728,11 +731,295 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (./sections/part1-abstract.tex
 Package CJKpunct Info: use punctuation spaces for family 'rm' with punctstyle (quanjiao) on input line 4.
-) (./sections/part2-introduction.tex) (./sections/part3-theory-basis-method.tex) (./sections/part4-result-discussion.tex) (./sections/part5-conclusion.tex) (./sections/part6-reference.tex (d:/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
+) (./sections/part2-introduction.tex) (./sections/part3-theory-basis-method.tex
+
+LaTeX Warning: Reference `tab:geometry' on page 1 undefined on input line 16.
+
+
+./sections/part3-theory-basis-method.tex:21: LaTeX Error: Environment tabularx undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.21   \begin{tabularx}
+                       {0.86\linewidth}{Ycc}
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+./sections/part3-theory-basis-method.tex:21: Missing number, treated as zero.
+<to be read again> 
+                   }
+l.21   \begin{tabularx}{0.86\linewidth}
+                                       {Ycc}
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:21: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   }
+l.21   \begin{tabularx}{0.86\linewidth}
+                                       {Ycc}
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:22: Misplaced \noalign.
+\toprule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
+l.22     \toprule
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:23: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.23     参数 &
+                  符号 & 数值 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:23: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.23     参数 & 符号 &
+                           数值 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:24: Misplaced \noalign.
+\midrule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
+l.24     \midrule
+                 
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:25: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.25     转子外径 &
+                        $D$ & $\RotorDiameter\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:25: Misplaced alignment tab character &.
+l.25     转子外径 & $D$ &
+                              $\RotorDiameter\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:26: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.26     导程 &
+                  $H$ & $\RotorLead\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:26: Misplaced alignment tab character &.
+l.26     导程 & $H$ &
+                        $\RotorLead\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:27: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.27     有效工作长度 &
+                              $L$ & $\RotorLength\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:27: Misplaced alignment tab character &.
+l.27     有效工作长度 & $L$ &
+                                    $\RotorLength\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:28: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.28     转子头数 &
+                        $z$ & 1 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:28: Misplaced alignment tab character &.
+l.28     转子头数 & $z$ &
+                              1 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:29: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.29     径向间隙 &
+                        $\delta_r$ & $\RadialGap\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:29: Misplaced alignment tab character &.
+l.29     径向间隙 & $\delta_r$ &
+                                     $\RadialGap\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:30: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.30     齿侧间隙 &
+                        $\delta_f$ & $\FlankGap\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:30: Misplaced alignment tab character &.
+l.30     齿侧间隙 & $\delta_f$ &
+                                     $\FlankGap\ \mathrm{mm}$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:31: Misplaced \noalign.
+\bottomrule ->\noalign 
+                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
+l.31     \bottomrule
+                    
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+
+./sections/part3-theory-basis-method.tex:32: LaTeX Error: \begin{table} on input line 18 ended by \end{tabularx}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.32   \end{tabularx}
+                     
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+(d:/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
 File: ctex-zhmap-windows.tex 2022/07/14 v2.5.10 Windows font map loader for pdfTeX and DVIPDFMx (CTEX)
 {d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{UGBK.sfd}{Unicode.sfd}) [1
 
-])
+]
+./sections/part3-theory-basis-method.tex:39: Undefined control sequence.
+l.39   \figplaceholder
+                      {34mm}{实际结构及计算域图预留位置\\[0.6em]
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
+<argument> \TheoreticalDisplacement 
+                                    
+l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
+                                                  \ \mathrm{m^3/r}$，对应...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
+<argument> ...oice@false \TheoreticalDisplacement 
+                                                  
+l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
+                                                  \ \mathrm{m^3/r}$，对应...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
+<argument> ...oice@false \TheoreticalDisplacement 
+                                                  
+l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
+                                                  \ \mathrm{m^3/r}$，对应...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:45: Undefined control sequence.
+<argument> ...oice@false \TheoreticalDisplacement 
+                                                  
+l.45 ...��为 $V_d=\text{\TheoreticalDisplacement}
+                                                  \ \mathrm{m^3/r}$，对应...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -740,27 +1027,1231 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[2] (./main.aux)
+[2]
+
+LaTeX Warning: Citation `ansysdynamic2024' on page 3 undefined on input line 61.
+
+./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
+l.64   +\int_{\partial V(t)}\rho(\vect
+                                       u-\vect u_g)\cdot\vect n\,\dd A=0,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
+l.64   +\int_{\partial V(t)}\rho(\vect u-\vect
+                                               u_g)\cdot\vect n\,\dd A=0,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:64: Undefined control sequence.
+l.64 ...ial V(t)}\rho(\vect u-\vect u_g)\cdot\vect
+                                                   n\,\dd A=0,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:70: Undefined control sequence.
+l.70     \frac{\dd}{\dd t}\int_{V(t)}\rho\vect
+                                               u\,\dd V
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:71: Undefined control sequence.
+l.71     &+\int_{\partial V(t)}\rho\vect
+                                         u
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
+l.72        \big[(\vect
+                        u-\vect u_g)\cdot\vect n\big]\,\dd A\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
+l.72        \big[(\vect u-\vect
+                                u_g)\cdot\vect n\big]\,\dd A\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:72: Undefined control sequence.
+l.72        \big[(\vect u-\vect u_g)\cdot\vect
+                                               n\big]\,\dd A\\
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
+l.73     &=\int_{\partial V(t)}(-p\vect
+                                        I+\vect\tau_{\mathrm{eff}})\cdot\vec...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
+l.73     &=\int_{\partial V(t)}(-p\vect I+\vect
+                                               \tau_{\mathrm{eff}})\cdot\vec...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:73: Undefined control sequence.
+l.73 ...vect I+\vect\tau_{\mathrm{eff}})\cdot\vect
+                                                   n\,\dd A
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:74: Undefined control sequence.
+l.74        +\int_{V(t)}\vect
+                              f_b\,\dd V .
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
+<recently read> \vect 
+                      
+l.78 式中，$\rho$ 为流体密度，$\vect
+                                              u$ 为流体速度，$\vect u_...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
+<recently read> \vect 
+                      
+l.78 ...��度，$\vect u$ 为流体速度，$\vect
+                                                   u_g$ 为控制面网格�...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
+<recently read> \vect 
+                      
+l.78 ...ect u_g$ 为控制面网格速度，$\vect
+                                                   n$ 为外法向单位矢�...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
+<recently read> \vect 
+                      
+l.78 ...��向单位矢量，$p$ 为静压，$\vect
+                                                   I$ 为单位张量，$\ve...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:78: Undefined control sequence.
+<recently read> \vect 
+                      
+l.78 ...��压，$\vect I$ 为单位张量，$\vect
+                                                   f_b$ 为体力密度。
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:79: Undefined control sequence.
+<recently read> \vect 
+                      
+l.79 对流通量采用 $\vect
+                               u-\vect u_g$，表示流体相对移动控制...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:79: Undefined control sequence.
+l.79 对流通量采用 $\vect u-\vect
+                                       u_g$，表示流体相对移动控制...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:81: Undefined control sequence.
+l.81 ...ac{\dd V}{\dd t}=\int_{\partial V(t)}\vect
+                                                   u_g\cdot\vect n\,\dd A,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:81: Undefined control sequence.
+l.81 ...t}=\int_{\partial V(t)}\vect u_g\cdot\vect
+                                                   n\,\dd A,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+LaTeX Warning: Citation `ansysdynamic2024' on page 3 undefined on input line 84.
+
+
+LaTeX Warning: Citation `menter1994' on page 3 undefined on input line 87.
+
+./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
+l.89   \vect
+            \tau_{\mathrm{eff}}=2(\mu+\mu_t)\vect S-\frac{2}{3}\rho k\vect I,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
+l.89   \vect\tau_{\mathrm{eff}}=2(\mu+\mu_t)\vect
+                                                  S-\frac{2}{3}\rho k\vect I,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:89: Undefined control sequence.
+l.89 ...2(\mu+\mu_t)\vect S-\frac{2}{3}\rho k\vect
+                                                   I,
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
+l.91   \vect
+             S=\frac{1}{2}\big[\nabla\vect u+(\nabla\vect u)^{\mathrm T}\big],
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
+l.91   \vect S=\frac{1}{2}\big[\nabla\vect
+                                           u+(\nabla\vect u)^{\mathrm T}\big],
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:91: Undefined control sequence.
+l.91 ...\frac{1}{2}\big[\nabla\vect u+(\nabla\vect
+                                                   u)^{\mathrm T}\big],
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:94: Undefined control sequence.
+<recently read> \vect 
+                      
+l.94 ...��动力黏度，$k$ 为湍动能，$\vect
+                                                   S$ 为应变率张量。�...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+LaTeX Warning: Citation `ansyssst2025' on page 3 undefined on input line 96.
+
+./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
+<argument> ...partial t}+\nabla \cdot (\rho \vect 
+                                                  u k) &=\nabla \cdot (\Gamm...
+l.104 \end{align}
+                 
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
+<argument> ...partial t}+\nabla \cdot (\rho \vect 
+                                                  u\omega ) &=\nabla \cdot (...
+l.104 \end{align}
+                 
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
+<argument> ...partial t}+\nabla \cdot (\rho \vect 
+                                                  u k) &=\nabla \cdot (\Gamm...
+l.104 \end{align}
+                 
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:104: Undefined control sequence.
+<argument> ...partial t}+\nabla \cdot (\rho \vect 
+                                                  u\omega ) &=\nabla \cdot (...
+l.104 \end{align}
+                 
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+LaTeX Warning: Reference `eq:ale-mass' on page 3 undefined on input line 105.
+
+
+LaTeX Warning: Reference `eq:gcl' on page 3 undefined on input line 105.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[3]
+
+LaTeX Warning: Reference `tab:fluid-properties' on page 4 undefined on input line 112.
+
+
+./sections/part3-theory-basis-method.tex:117: LaTeX Error: Environment tabularx undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.117   \begin{tabularx}
+                        {\linewidth}{Yccc}
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+./sections/part3-theory-basis-method.tex:117: Missing number, treated as zero.
+<to be read again> 
+                   }
+l.117   \begin{tabularx}{\linewidth}
+                                    {Yccc}
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:117: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   }
+l.117   \begin{tabularx}{\linewidth}
+                                    {Yccc}
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:118: Misplaced \noalign.
+\toprule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
+l.118     \toprule
+                  
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.119     介质 &
+                   密度/$(\mathrm{kg/m^3})$ & 动力黏度/$(\mathrm{mPa\c...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
+l.119     介质 & 密度/$(\mathrm{kg/m^3})$ &
+                                                动力黏度/$(\mathrm{mPa\c...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:119: Misplaced alignment tab character &.
+l.119 ... & 动力黏度/$(\mathrm{mPa\cdot s})$ &
+                                                   $Re_D$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:120: Misplaced \noalign.
+\midrule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
+l.120     \midrule
+                  
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.121     水 &
+                1000 & 1 & $2.36\times10^5$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
+l.121     水 & 1000 &
+                       1 & $2.36\times10^5$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:121: Misplaced alignment tab character &.
+l.121     水 & 1000 & 1 &
+                           $2.36\times10^5$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.122     油 &
+                889 & 150 & $1.40\times10^3$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
+l.122     油 & 889 &
+                      150 & $1.40\times10^3$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:122: Misplaced alignment tab character &.
+l.122     油 & 889 & 150 &
+                            $1.40\times10^3$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.123     油 &
+                889 & 300 & $7.00\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
+l.123     油 & 889 &
+                      300 & $7.00\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:123: Misplaced alignment tab character &.
+l.123     油 & 889 & 300 &
+                            $7.00\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.124     油 &
+                889 & 1000 & $2.10\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
+l.124     油 & 889 &
+                      1000 & $2.10\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:124: Misplaced alignment tab character &.
+l.124     油 & 889 & 1000 &
+                             $2.10\times10^2$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.125     油 &
+                889 & 3000 & $7.00\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
+l.125     油 & 889 &
+                      3000 & $7.00\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:125: Misplaced alignment tab character &.
+l.125     油 & 889 & 3000 &
+                             $7.00\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.126     油 &
+                889 & 5000 & $4.20\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
+l.126     油 & 889 &
+                      5000 & $4.20\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:126: Misplaced alignment tab character &.
+l.126     油 & 889 & 5000 &
+                             $4.20\times10^1$ \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:127: Misplaced \noalign.
+\bottomrule ->\noalign 
+                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
+l.127     \bottomrule
+                     
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+
+./sections/part3-theory-basis-method.tex:128: LaTeX Error: \begin{table} on input line 114 ended by \end{tabularx}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.128   \end{tabularx}
+                      
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
+l.134   \vect
+              u_{w,i}=\vect\Omega_i\times(\vect x-\vect x_{c,i}),
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
+l.134   \vect u_{w,i}=\vect
+                           \Omega_i\times(\vect x-\vect x_{c,i}),
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
+l.134   \vect u_{w,i}=\vect\Omega_i\times(\vect
+                                                x-\vect x_{c,i}),
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:134: Undefined control sequence.
+l.134 ...u_{w,i}=\vect\Omega_i\times(\vect x-\vect
+                                                   x_{c,i}),
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:135: Undefined control sequence.
+l.135   \qquad |\vect
+                     \Omega_i|=\frac{2\pi n}{60}=50\pi\ \mathrm{rad/s},
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:138: Undefined control sequence.
+<recently read> \vect 
+                      
+l.138 其中，$\vect
+                      x_{c,i}$ 为第 $i$ 个转子轴线上的参考位置�...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (3.74716pt too wide) in paragraph at lines 137--139
+\C70/rm/m/n/12/51 v \C70/rm/m/n/12/4e -|\C70/rm/m/n/12/ff ^^L| $\OML/cmm/m/it/12 x[]$ \C70/rm/m/n/12/4e : \C70/rm/m/n/12/7b , $\OML/cmm/m/it/12 i$ \C70/rm/m/n/12/4e * \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/8f t \C70/rm/m/n/12/7e � \C70/rm/m/n/12/4e 
+ \C70/rm/m/n/12/76 � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n|\C70/rm/m/n/12/30 ^^B| \C70/rm/m/n/12/4e � \C70/rm/m/n/12/53 � \C70/rm/m/n/12/80 ^^C \C70/rm/m/n/12/8f l \C70/rm/m/n/12/5b P \C70/rm/m/n/12/76 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/4f M \C70/rm/m/n/12/7f n \C70/rm/m/n/12/5b � \C70/rm/m/n/12/4e I \C70/rm/m/n/12/76 � \C70/rm/m/n/12/4f M $\OML/cmm/m/it/12 ^^R \OT1/cmr/m/n/12 = [](
+\OML/cmm/m/it/12 t \OT1/cmr/m/n/12 +
+ []
+
+
+LaTeX Warning: Citation `ansysboundary2025' on page 4 undefined on input line 149.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[4]
+
+LaTeX Warning: Citation `ansysboundary2025' on page 5 undefined on input line 156.
+
+
+LaTeX Warning: Reference `tab:cases' on page 5 undefined on input line 169.
+
+./sections/part3-theory-basis-method.tex:169: Undefined control sequence.
+l.169 ...具体工程或试验取值来源为\todo
+                                                  {补入所依据的设计�...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (11.39253pt too wide) in paragraph at lines 169--170
+\C70/rm/m/n/12/5e � \C70/rm/m/n/12/67 a \C70/rm/m/n/12/4e �  \C70/rm/m/n/12/96 � \C70/rm/m/n/12/8d ^^_ \C70/rm/m/n/12/8f } \C70/rm/m/n/12/58 � \C70/rm/m/n/12/52 � \C70/rm/m/n/12/76 � \C70/rm/m/n/12/63 � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/54 � \C70/rm/m/n/12/5e �|\C70/rm/m/n/12/ff ^^[| $\OT1/cmr/m/n/12 150$--$3000 []$ \C70/rm/m/n/12/6c � \C70/rm/m/n/12/5d � \C70/rm/m/n/12/51 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/76 � $\OT1/cmr/m/n/12 2\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5$--$7\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$|\C70/rm/m/n/12/ff ^^L| $\OT1/cmr/m/n/12 5000 []$
+ []
+
+
+Overfull \hbox (0.33388pt too wide) in paragraph at lines 169--170
+\C70/rm/m/n/12/5d � \C70/rm/m/n/12/51 � \C70/rm/m/n/12/89 � \C70/rm/m/n/12/76 � $\OT1/cmr/m/n/12 3\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 0$--$6\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$|\C70/rm/m/n/12/ff ^^L| \C70/rm/m/n/12/75 ( \C70/rm/m/n/12/4e � \C70/rm/m/n/12/6b � \C70/rm/m/n/12/8f � \C70/rm/m/n/12/4e - \C70/rm/m/n/12/9a � \C70/rm/m/n/12/8d ^^_ \C70/rm/m/n/12/8f } \C70/rm/m/n/12/4e  \C70/rm/m/n/12/76 � \C70/rm/m/n/12/63 � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/4f � \C70/rm/m/n/12/63 ^^A \C70/rm/m/n/12/54 � \C70/rm/m/n/12/52 � \C70/rm/m/n/12/73 � \C70/rm/m/n/12/53 � ^^V|\C70/rm/m/n/12/30 ^^B| \C70/rm/m/n/12/54 ^^D \C70/rm/m/n/12/7e � \C70/rm/m/n/12/91 � \C70/rm/m/n/12/75 ( $\OT1/cmr/m/n/12 0\OML/cmm/m/it/12 :\OT1/cmr/m/n/12 5 []$
+ []
+
+
+./sections/part3-theory-basis-method.tex:174: LaTeX Error: Environment tabularx undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.174   \begin{tabularx}
+                        {\linewidth}{Ycccc}
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+./sections/part3-theory-basis-method.tex:174: Missing number, treated as zero.
+<to be read again> 
+                   }
+l.174   \begin{tabularx}{\linewidth}
+                                    {Ycccc}
+A number should have been here; I inserted `0'.
+(If you can't figure out why I needed to see a number,
+look up `weird error' in the index to The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:174: Illegal unit of measure (pt inserted).
+<to be read again> 
+                   }
+l.174   \begin{tabularx}{\linewidth}
+                                    {Ycccc}
+Dimensions can be in units of em, ex, in, pt, pc,
+cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
+I'll assume that you meant to say pt, for printer's points.
+To recover gracefully from this error, it's best to
+delete the erroneous units; e.g., type `2' to delete
+two letters. (See Chapter 27 of The TeXbook.)
+
+./sections/part3-theory-basis-method.tex:175: Misplaced \noalign.
+\toprule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
+l.175     \toprule
+                  
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.176     介质 &
+                   黏度/$(\mathrm{mPa\cdot s})$ & 名义压差/$\mathrm{MP...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
+l.176 ...介质 & 黏度/$(\mathrm{mPa\cdot s})$ &
+                                                   名义压差/$\mathrm{MPa...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
+l.176 ...cdot s})$ & 名义压差/$\mathrm{MPa}$ &
+                                                   步长/$\mathrm{MPa}$ & �...
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:176: Misplaced alignment tab character &.
+l.176 .../$\mathrm{MPa}$ & 步长/$\mathrm{MPa}$ &
+                                                   工况数 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:177: Misplaced \noalign.
+\midrule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
+l.177     \midrule
+                  
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.178     水 &
+                1 & $0.5$--$4.0$ & 0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
+l.178     水 & 1 &
+                    $0.5$--$4.0$ & 0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
+l.178     水 & 1 & $0.5$--$4.0$ &
+                                   0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:178: Misplaced alignment tab character &.
+l.178     水 & 1 & $0.5$--$4.0$ & 0.5 &
+                                         8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.179     油 &
+                150 & $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
+l.179     油 & 150 &
+                      $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
+l.179     油 & 150 & $2.5$--$7.5$ &
+                                     0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:179: Misplaced alignment tab character &.
+l.179     油 & 150 & $2.5$--$7.5$ & 0.5 &
+                                           11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.180     油 &
+                300 & $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
+l.180     油 & 300 &
+                      $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
+l.180     油 & 300 & $2.5$--$7.5$ &
+                                     0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:180: Misplaced alignment tab character &.
+l.180     油 & 300 & $2.5$--$7.5$ & 0.5 &
+                                           11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.181     油 &
+                1000 & $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
+l.181     油 & 1000 &
+                       $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
+l.181     油 & 1000 & $2.5$--$7.5$ &
+                                      0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:181: Misplaced alignment tab character &.
+l.181     油 & 1000 & $2.5$--$7.5$ & 0.5 &
+                                            11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.182     油 &
+                3000 & $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
+l.182     油 & 3000 &
+                       $2.5$--$7.5$ & 0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
+l.182     油 & 3000 & $2.5$--$7.5$ &
+                                      0.5 & 11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:182: Misplaced alignment tab character &.
+l.182     油 & 3000 & $2.5$--$7.5$ & 0.5 &
+                                            11 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.183     油 &
+                5000 & $3.0$--$6.5$ & 0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
+l.183     油 & 5000 &
+                       $3.0$--$6.5$ & 0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
+l.183     油 & 5000 & $3.0$--$6.5$ &
+                                      0.5 & 8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:183: Misplaced alignment tab character &.
+l.183     油 & 5000 & $3.0$--$6.5$ & 0.5 &
+                                            8 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:184: Misplaced \noalign.
+\midrule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global \@...
+l.184     \midrule
+                  
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
+<recently read> &
+                 
+l.185     合计 &
+                   --- & --- & --- & 60 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
+l.185     合计 & --- &
+                         --- & --- & 60 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
+l.185     合计 & --- & --- &
+                               --- & 60 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:185: Misplaced alignment tab character &.
+l.185     合计 & --- & --- & --- &
+                                     60 \\
+I can't figure out why you would want to use a tab mark
+here. If you just want an ampersand, the remedy is
+simple: Just type `I\&' now. But if some right brace
+up above has ended a previous alignment prematurely,
+you're probably due for more error messages, and you
+might try typing `S' now just to see what is salvageable.
+
+./sections/part3-theory-basis-method.tex:186: Misplaced \noalign.
+\bottomrule ->\noalign 
+                       {\ifnum 0=`}\fi \@aboverulesep =\aboverulesep \global...
+l.186     \bottomrule
+                     
+I expect to see \noalign only after the \cr of
+an alignment. Proceed, and I'll ignore this case.
+
+
+./sections/part3-theory-basis-method.tex:187: LaTeX Error: \begin{table} on input line 171 ended by \end{tabularx}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.187   \end{tabularx}
+                      
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[5]
+./sections/part3-theory-basis-method.tex:217: Undefined control sequence.
+l.217   Q(t)=\int_{A_{\mathrm{out}}}\vect
+                                          u\cdot\vect n\,\dd A.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+./sections/part3-theory-basis-method.tex:217: Undefined control sequence.
+l.217 ...=\int_{A_{\mathrm{out}}}\vect u\cdot\vect
+                                                   n\,\dd A.
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+) (./sections/part4-result-discussion.tex) (./sections/part5-conclusion.tex) (./sections/part6-reference.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[6])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[7] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/07/14>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: AE38C9B2DC5A52CD35C02ED0F5B507D4;344.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: <no file>
+(rerunfilecheck)             After:  3A7A2AFF9D5C28F8058B632BE56732A9;1911.
  ) 
 Here is how much of TeX's memory you used:
- 15536 strings out of 467524
- 264382 string characters out of 5423188
- 668819 words of memory out of 5000000
- 43969 multiletter control sequences out of 15000+600000
- 670837 words of font info for 197 fonts, out of 8000000 for 9000
+ 16753 strings out of 467524
+ 282253 string characters out of 5423188
+ 688975 words of memory out of 5000000
+ 45038 multiletter control sequences out of 15000+600000
+ 695676 words of font info for 290 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 78i,11n,92p,1222b,481s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb>
-Output written on main.pdf (2 pages, 394554 bytes).
+ 78i,12n,92p,1222b,484s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (7 pages, 657221 bytes).
 PDF statistics:
- 479 PDF objects out of 1000 (max. 8388607)
- 311 compressed objects within 4 object streams
- 11 named destinations out of 1000 (max. 500000)
+ 706 PDF objects out of 1000 (max. 8388607)
+ 475 compressed objects within 5 object streams
+ 48 named destinations out of 1000 (max. 500000)
  293 words of extra memory for PDF output out of 10000 (max. 10000000)
 

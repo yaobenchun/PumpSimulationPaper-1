@@ -1,5 +1,227 @@
 % !TEX root = ../main.tex
+\newcommand{\RotorDiameter}{54.86}
+\newcommand{\RotorLead}{40}
+\newcommand{\RotorLength}{162}
+\newcommand{\RadialGap}{0.1}
+\newcommand{\FlankGap}{0.1}
+\newcommand{\RotorSpeed}{1500}
+\newcommand{\ReferenceTemperature}{293.15}
+\newcommand{\InletPressure}{101325}
+\newcommand{\WaterDensity}{1000}
+\newcommand{\OilDensity}{889}
+\newcommand{\WaterViscosity}{1}
 
 \section{理论基础与方法}
-研究对象为非密封式双螺杆泵，主、从转子齿数都为1。将泵内被液体占据的区域提取为计算域，包含实际的流域和进出口加长域。双螺杆转子总长为 162 mm，两根轴线均平行于全局 Z 轴。主动和从动转子的轴心分别为（0，0，0）m、（0，0.0445，0）m，中心距为 44.5 mm。两根轴线位于 X＝0 的纵截面。各类间隙的尺寸和建模范围见表1。模型的几何结构和坐标定义见图1。
-为降低计算量，对被简化的倒角、螺纹、连接结构等进行简化；保留直接控制腔室连通和泄漏的流域。径向间隙、啮合间隙与端面间隙的命名及测量位置见图1局部放大图。
+\subsection{泵结构与计算域}\label{sec:geometry}
+以井下举升双螺杆泵内部连通的液体空间为研究对象，建立包含吸入流道、转子工作区及排出流道的三维计算域。两根单头转子在泵壳内同步反向旋转，通过工作腔的形成、轴向输送及与排出流道的连通，实现液体输送。本文采用固定几何模型，转子外径、导程、有效工作长度及实际间隙尺寸在各工况间保持一致，主要参数见表\ref{tab:geometry}。
+
+\begin{table}[htbp]
+  \centering
+  \caption{双螺杆泵主要结构参数}\label{tab:geometry}
+  \begin{tabularx}{0.86\linewidth}{Ycc}
+    \toprule
+    参数 & 符号 & 数值 \\
+    \midrule
+    转子外径 & $D$ & $\RotorDiameter\ \mathrm{mm}$ \\
+    导程 & $H$ & $\RotorLead\ \mathrm{mm}$ \\
+    有效工作长度 & $L$ & $\RotorLength\ \mathrm{mm}$ \\
+    转子头数 & $z$ & 1 \\
+    径向间隙 & $\delta_r$ & $\RadialGap\ \mathrm{mm}$ \\
+    齿侧间隙 & $\delta_f$ & $\FlankGap\ \mathrm{mm}$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+工作腔定义为特定转子相位下由转子齿面及泵壳围成的输送单元，沿实际液体输送路径依次编号。工作腔之间通过径向间隙及齿侧间隙连通，其局部交换由腔间压差与转子壁面运动共同驱动。计算域保留上述实际连通关系，使整体排量变化能够与具体间隙路径的净通量对应。入口、出口及转子工作区之间的连接区域按照实际几何保留，监测截面和间隙截面的具体位置统一标注于几何图及监测位置图中。
+
+\begin{figure}[htbp]
+  \centering
+  \figplaceholder{34mm}{实际结构及计算域图预留位置\\[0.6em]
+    标出吸入流道、转子工作区、排出流道及两类 $0.1\ \mathrm{mm}$ 间隙。\\
+    请置入真实 CAD/网格图，并标明转子型线、中心距和流动方向。}
+  \caption{双螺杆泵结构、计算域及关键间隙位置（真实几何图待置入）}\label{fig:geometry}
+\end{figure}
+
+理论排量 $V_d$ 定义为理想密封、充分充液条件下整泵每转由吸入侧输送至排出侧的液体体积，由实际转子型线、导程及每转输送腔数确定。本文理论排量为 $V_d=\text{\TheoreticalDisplacement}\ \mathrm{m^3/r}$，对应理论流量为
+\begin{equation}
+  Q_{\mathrm{th}}=V_d\frac{n}{60},
+  \label{eq:theoretical-flow}
+\end{equation}
+式中，$n$ 为转速，单位为 $\mathrm{r/min}$。计算统一采用 $n=\RotorSpeed\ \mathrm{r/min}$，使各工况具有相同的理论输送能力。实际流量相对理论流量的变化用于评价给定结构在不同介质及压差负载下的排量保持能力。
+
+\subsection{控制方程与运动处理}\label{sec:equations}
+
+\subsubsection{物理模型与基本假设}
+
+计算采用等温、单相、不可压缩牛顿流体模型，参考温度为 $T_0=\ReferenceTemperature\ \mathrm{K}$，即 $20\,{}^\circ\mathrm{C}$。各工况的密度及动力黏度作为常数给定，水的密度取 $\WaterDensity\ \mathrm{kg/m^3}$，油的密度统一取 $\OilDensity\ \mathrm{kg/m^3}$。温度作为恒物性模型的参照条件，本文不求解温度演化、相变及气液相间输运。转子与泵壳按刚体处理，间隙不随载荷和温度变化。该抽象用于分析固定温度、固定几何条件下黏性作用与压差加载对输送性能的共同影响。
+
+流动在惯性坐标系内求解，采用移动控制体处理转子运动引起的流体域边界变化。水工况中的速度和压力表示雷诺平均量，油工况采用相应的非定常层流量。转子表面与泵壳表面均满足无滑移条件；前者的壁面速度由刚体运动确定，后者保持静止。
+\subsubsection{移动控制体守恒方程}
+
+对任意随时间变化的控制体 $V(t)$，质量守恒方程为\cite{ansysdynamic2024}
+\begin{equation}
+  \frac{\dd}{\dd t}\int_{V(t)}\rho\,\dd V
+  +\int_{\partial V(t)}\rho(\vect u-\vect u_g)\cdot\vect n\,\dd A=0,
+  \label{eq:ale-mass}
+\end{equation}
+动量守恒方程为
+\begin{equation}
+  \begin{aligned}
+    \frac{\dd}{\dd t}\int_{V(t)}\rho\vect u\,\dd V
+    &+\int_{\partial V(t)}\rho\vect u
+       \big[(\vect u-\vect u_g)\cdot\vect n\big]\,\dd A\\
+    &=\int_{\partial V(t)}(-p\vect I+\vect\tau_{\mathrm{eff}})\cdot\vect n\,\dd A
+       +\int_{V(t)}\vect f_b\,\dd V .
+  \end{aligned}
+  \label{eq:ale-momentum}
+\end{equation}
+式中，$\rho$ 为流体密度，$\vect u$ 为流体速度，$\vect u_g$ 为控制面网格速度，$\vect n$ 为外法向单位矢量，$p$ 为静压，$\vect I$ 为单位张量，$\vect f_b$ 为体力密度。
+对流通量采用 $\vect u-\vect u_g$，表示流体相对移动控制面的输运速度。网格更新同时满足几何守恒关系
+\begin{equation}
+  \frac{\dd V}{\dd t}=\int_{\partial V(t)}\vect u_g\cdot\vect n\,\dd A,
+  \label{eq:gcl}
+\end{equation}
+使控制体体积变化与边界扫掠体积保持一致。该处理将工作腔几何变化与液体跨面通量置于同一守恒框架内\cite{ansysdynamic2024}。
+\subsubsection{流动模型及其适用尺度}
+
+牛顿流体的分子黏性应力由速度梯度确定。水工况采用 SST $k$--$\omega$ 模型\cite{menter1994}封闭雷诺应力，油工况采用非定常层流模型。在不可压缩条件下，有效应力为
+\begin{equation}
+  \vect\tau_{\mathrm{eff}}=2(\mu+\mu_t)\vect S-\frac{2}{3}\rho k\vect I,
+  \qquad
+  \vect S=\frac{1}{2}\big[\nabla\vect u+(\nabla\vect u)^{\mathrm T}\big],
+  \label{eq:effective-stress}
+\end{equation}
+其中，$\mu$ 为动力黏度，$\mu_t$ 为湍流动力黏度，$k$ 为湍动能，$\vect S$ 为应变率张量。层流计算中取 $\mu_t=0$、$k=0$。
+
+SST 模型分别求解湍动能 $k$ 与比耗散率 $\omega$ 的输运方程，其惯性坐标系下的结构可表示为\cite{ansyssst2025}
+\begin{align}
+  \frac{\partial(\rho k)}{\partial t}+\nabla\cdot(\rho\vect u k)
+  &=\nabla\cdot(\Gamma_k\nabla k)+\widetilde G_k-Y_k,
+  \label{eq:sst-k}\\
+  \frac{\partial(\rho\omega)}{\partial t}+\nabla\cdot(\rho\vect u\omega)
+  &=\nabla\cdot(\Gamma_\omega\nabla\omega)+G_\omega-Y_\omega+D_\omega,
+  \label{eq:sst-omega}
+\end{align}
+其中，$\Gamma_k$ 和 $\Gamma_\omega$ 为有效扩散系数，$\widetilde G_k$ 与 $G_\omega$ 为生成项，$Y_k$ 与 $Y_\omega$ 为耗散项，$D_\omega$ 为交叉扩散项。上述方程在移动网格上按式\eqref{eq:ale-mass}--\eqref{eq:gcl}相同的相对通量原则离散。模型通过近壁与远壁区域的混合及湍流黏度限制，描述近壁剪切和局部逆压梯度流动。
+
+为比较不同黏度工况的惯性与黏性作用尺度，以转子外径和外缘圆周速度定义特征雷诺数
+\begin{equation}
+  U_t=\frac{\pi Dn}{60},\qquad Re_D=\frac{\rho U_tD}{\mu}.
+  \label{eq:rotor-reynolds}
+\end{equation}
+在 $1500\ \mathrm{r/min}$ 下，$U_t\approx4.31\ \mathrm{m/s}$，按已给定物性计算得到表\ref{tab:fluid-properties}中的 $Re_D$。该尺度用于比较各介质中壁面运动相关的惯性与黏性作用；局部间隙流态进一步采用 $Re_g=\rho U_gD_{h,g}/\mu$ 核查，其中 $U_g$ 为间隙流动特征速度，$D_{h,g}$ 为间隙水力直径。局部速度剖面及雷诺数的核查结果为。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{介质物性及转子尺度雷诺数}\label{tab:fluid-properties}
+  \begin{tabularx}{\linewidth}{Yccc}
+    \toprule
+    介质 & 密度/$(\mathrm{kg/m^3})$ & 动力黏度/$(\mathrm{mPa\cdot s})$ & $Re_D$ \\
+    \midrule
+    水 & 1000 & 1 & $2.36\times10^5$ \\
+    油 & 889 & 150 & $1.40\times10^3$ \\
+    油 & 889 & 300 & $7.00\times10^2$ \\
+    油 & 889 & 1000 & $2.10\times10^2$ \\
+    油 & 889 & 3000 & $7.00\times10^1$ \\
+    油 & 889 & 5000 & $4.20\times10^1$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsubsection{转子运动与腔室连通}
+两转子按照实际啮合关系同步反向运动，壁面速度由刚体转动确定：
+\begin{equation}
+  \vect u_{w,i}=\vect\Omega_i\times(\vect x-\vect x_{c,i}),
+  \qquad |\vect\Omega_i|=\frac{2\pi n}{60}=50\pi\ \mathrm{rad/s},
+  \label{eq:wall-motion}
+\end{equation}
+其中，$\vect x_{c,i}$ 为第 $i$ 个转子轴线上的参考位置。以参考转子的角位置定义相位 $\theta=\operatorname{mod}(\Omega t+\theta_0,2\pi)$，用于跨工况对齐工作腔的几何状态。单个完整旋转周期为
+\begin{equation}
+  T_r=\frac{60}{n}=0.04\ \mathrm{s}.
+  \label{eq:rotation-period}
+\end{equation}
+转子运动通过动网格更新描述，工作腔的形成、吸入、输送及排出过程由真实几何连通变化确定。动网格更新采用一种“关键帧”式的、基于预生成网格序列的点对点更新策略，计算过程中检查间隙连通、单元有效体积及跨面通量的一致性。
+
+\subsection{边界条件与工况设计}\label{sec:conditions}
+
+\subsubsection{施加量与响应量}
+
+入口以一个标准大气压作为压力基准。在所采用的压力入口边界中，入口绝对总压为 $p_{t,\mathrm{in}}^{\mathrm{abs}}=\InletPressure\ \mathrm{Pa}$，出口给定静压，通过调节出口压力施加不同负载。密度、黏度、转速及几何参数为输入量，输出流量、转子力矩、内部压力和间隙通量由计算得到。入口总压与出口静压的含义遵循对应压力边界定义\cite{ansysboundary2025}。
+
+将边界设定的名义压差定义为
+\begin{equation}
+  \Delta p_{\mathrm{nom}}=p_{s,\mathrm{out}}^{\mathrm{set}}-p_{t,\mathrm{in}}^{\mathrm{set}}.
+  \label{eq:nominal-pressure}
+\end{equation}
+全部压力采用统一参考，绝对压力与表压之间满足 $p^{\mathrm{abs}}=p^{\mathrm{gauge}}+p_{\mathrm{op}}$。若参考压力取 $101325\ \mathrm{Pa}$，入口总压对应表压为零\cite{ansysboundary2025}。性能分析中的实际静压差由固定监测截面提取：
+\begin{equation}
+  \Delta p_s(t)=\langle p_s\rangle_{A,\mathrm{out}}-
+               \langle p_s\rangle_{A,\mathrm{in}},\qquad
+  \langle p_s\rangle_A=\frac{1}{A}\int_A p_s\,\dd A.
+  \label{eq:measured-pressure}
+\end{equation}
+由此将施加的加载点与实际流场中的静压提升分别记录，并在性能曲线中采用一致的监测口径。
+
+\subsubsection{参数取值与扫描矩阵}
+
+本文以 $1500\ \mathrm{r/min}$ 为统一基准转速，保持理论排量和几何间隙一致，研究黏度变化如何调节压差负载下的排量保持能力及功率需求。水工况提供低黏度介质参照，油工况采用 $150$、$300$、$1000$、$3000$ 和 $5000\ \mathrm{mPa\cdot s}$ 五级非等间距取值，兼顾较宽黏度跨度与相邻黏度等级的比较。各档油的密度统一为 $889\ \mathrm{kg/m^3}$，黏度效应主要依据油工况内部的匹配对比识别。
+
+压差研究窗口按介质分组设置，见表\ref{tab:cases}。水工况覆盖 $0.5$--$4.0\ \mathrm{MPa}$，用于建立低黏度条件下随负载增加的排量响应；$150$--$3000\ \mathrm{mPa\cdot s}$ 油工况覆盖 $2.5$--$7.5\ \mathrm{MPa}$，$5000\ \mathrm{mPa\cdot s}$ 工况覆盖 $3.0$--$6.5\ \mathrm{MPa}$，用于比较中高负载下的排量保持和功率变化。各组采用 $0.5\ \mathrm{MPa}$ 统一步长，使相邻加载点能够在同一压力尺度上评价响应斜率。上述上下限作为本文的研究窗口使用，具体工程或试验取值来源为\todo{补入所依据的设计工况、台架范围或参数选取记录}。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{固定转速下的黏度--压差基础工况矩阵}\label{tab:cases}
+  \begin{tabularx}{\linewidth}{Ycccc}
+    \toprule
+    介质 & 黏度/$(\mathrm{mPa\cdot s})$ & 名义压差/$\mathrm{MPa}$ & 步长/$\mathrm{MPa}$ & 工况数 \\
+    \midrule
+    水 & 1 & $0.5$--$4.0$ & 0.5 & 8 \\
+    油 & 150 & $2.5$--$7.5$ & 0.5 & 11 \\
+    油 & 300 & $2.5$--$7.5$ & 0.5 & 11 \\
+    油 & 1000 & $2.5$--$7.5$ & 0.5 & 11 \\
+    油 & 3000 & $2.5$--$7.5$ & 0.5 & 11 \\
+    油 & 5000 & $3.0$--$6.5$ & 0.5 & 8 \\
+    \midrule
+    合计 & --- & --- & --- & 60 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+参数分析分为三个相互衔接的层次。首先，对各黏度分别进行压差扫描，建立实际流量、容积效率及输入功率曲线族，识别同一介质对负载的响应。其次，在名义压差 $3.0$--$4.0\ \mathrm{MPa}$ 共同区间比较全部介质，在 $3.0$--$6.5\ \mathrm{MPa}$ 共同区间比较全部油工况，识别黏度对压差敏感性的调节作用。最后，依据曲线特征选择代表工况，开展相同转子相位下的内流诊断。跨工况比较按实际监测压差匹配；需插值时采用曲线支持范围内的局部插值，并记录对应原始工况。
+
+\subsubsection{特殊工况的客观选取标准}
+
+特殊工况由性能响应定位。对响应量 $Y$，以相邻加载点差分估计压差斜率，并用无量纲局部灵敏度比较不同响应尺度：
+\begin{equation}
+  K_{p,i}^{Y}=\frac{Y_{i+1}-Y_i}{\overline{\Delta p}_{s,i+1}-\overline{\Delta p}_{s,i}},
+  \qquad
+  S_p^{Y}=\frac{\overline{\Delta p}_s}{Y}
+          \frac{\partial Y}{\partial\overline{\Delta p}_s}.
+  \label{eq:sensitivity}
+\end{equation}
+其中，$Y$ 可取平均流量、容积效率或输入功率。首先定位相邻区间斜率变化集中的位置；对于效率曲线，结合相邻斜率变号识别内部极值，并在其邻近区间增加加载点确认。曲线保持单调时，选择灵敏度较高且响应差异超过数值不确定度的区间。采样区间端点上的最大值按研究范围内的最优采样结果记录。
+
+对两档黏度和两档压差的组合，可用离散交互量
+\begin{equation}
+  I_Y=Y(\mu_H,p_H)-Y(\mu_H,p_L)-Y(\mu_L,p_H)+Y(\mu_L,p_L)
+  \label{eq:interaction}
+\end{equation}
+评价一个参数的响应是否随另一参数改变。其中 $p_L$ 和 $p_H$ 指匹配后的实际平均静压差，$\mu_L$ 和 $\mu_H$ 为所选黏度等级。交互量与对应数值不确定度共同评价，用于确定内部诊断应关注的参数组合。
+
+\subsection{性能与诊断指标}\label{sec:metrics}
+
+\subsubsection{实际流量与周期平均}
+
+在固定出口监测截面 $A_{\mathrm{out}}$ 上，以沿排出方向为正定义瞬时净体积流量：
+\begin{equation}
+  Q(t)=\int_{A_{\mathrm{out}}}\vect u\cdot\vect n\,\dd A.
+  \label{eq:actual-flow}
+\end{equation}
+采用截面的有符号净通量，以保留局部正向流动与反向流动的共同贡献。对于密度为常数的单相工况，质量流量与体积流量满足 $Q=\dot m/\rho$，转换时分别使用水和油对应的密度。
+
+在达到周期稳定后，取 $N$ 个完整旋转周期作为统计窗口，对任意瞬时量 $Y(t)$ 定义
+\begin{equation}
+  \overline Y=\frac{1}{NT_r}\int_{t_0}^{t_0+NT_r}Y(t)\,\dd t,
+  \label{eq:time-average}
+\end{equation}
+其中，$t_0$ 为统计起始时刻，$N$ 为完整统计周期数。不同工况采用相同的相位定义和周期统计原则，以保证均值与脉动特征可比。
