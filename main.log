@@ -1,28 +1,28 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  11 DEC 2026 15:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  14 DEC 2026 16:24
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**d:/github/PumpSimulationPaper-1/main.tex
-(d:/github/PumpSimulationPaper-1/main.tex
+**d:/GitHub/paper-1/PumpSimulationPaper-1/main.tex
+(d:/GitHub/paper-1/PumpSimulationPaper-1/main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
-(d:/texlive/2026/texmf-dist/tex/latex/ctex/ctexart.cls (d:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/ctexart.cls (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg
 File: ctexbackend.cfg 2022/07/14 v2.5.10 Backend configuration file (CTEX)
-) (d:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
 Package: expl3 2026-01-19 L3 programming layer (loader) 
- (d:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count275
 ))
 Document Class: ctexart 2022/07/14 v2.5.10 Chinese adapter for class article (CTEX)
-(d:/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty
 Package: ctexhook 2022/07/14 v2.5.10 Document and package hooks (CTEX)
-) (d:/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty
 Package: ctexpatch 2022/07/14 v2.5.10 Patching commands (CTEX)
-) (d:/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
 Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
- (d:/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def
 File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
 LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
 LaTeX Encoding Info:    Redeclaring text command \capitalcedilla (encoding TS1) on input line 49.
@@ -158,15 +158,15 @@ LaTeX Encoding Info:    Redeclaring text symbol \textdiv (encoding TS1) on input
 \l__ctex_tmp_dim=\dimen148
 \g__ctex_section_depth_int=\count277
 \g__ctex_font_size_int=\count278
- (d:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg
 File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
 )
 
 Class ctexart Warning: UTF8 will be used as the default encoding.
 
-(d:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/article.cls
 Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
-(d:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/size12.clo
 File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count279
@@ -180,23 +180,23 @@ File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen149
-) (d:/texlive/2026/texmf-dist/tex/latex/ctex/engine/ctex-engine-pdftex.def
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/engine/ctex-engine-pdftex.def
 File: ctex-engine-pdftex.def 2022/07/14 v2.5.10 (pdf)LaTeX adapter (CTEX)
- (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJKutf8.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJKutf8.sty
 Package: CJKutf8 2021/10/16 4.8.5
- (d:/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty
 Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
- (d:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
-)) (d:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks17
 \inpenc@posthook=\toks18
-) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.sty
 Package: CJK 2021/10/16 4.8.5
- (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/mule/MULEenc.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/mule/MULEenc.sty
 Package: MULEenc 2021/10/16 4.8.5
-) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.enc
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJK.enc
 File: CJK.enc 2021/10/16 4.8.5
 Now handling font encoding C00 ...
 ... no UTF-8 mapping file for font encoding C00
@@ -264,9 +264,9 @@ Now handling font encoding C62 ...
 ... no UTF-8 mapping file for font encoding C62
 )
 \CJK@indent=\box54
-) (d:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-)) (d:/texlive/2026/texmf-dist/tex/latex/cjkpunct/CJKpunct.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjkpunct/CJKpunct.sty
 Package: CJKpunct 2016/05/14 4.8.4
 \CJKpunct@cnta=\count287
 \CJKpunct@cntb=\count288
@@ -279,39 +279,39 @@ Package: CJKpunct 2016/05/14 4.8.4
    defining Unicode char U+201D (decimal 8221)
    defining Unicode char U+2014 (decimal 8212)
    defining Unicode char U+2026 (decimal 8230)
- (d:/texlive/2026/texmf-dist/tex/latex/cjkpunct/CJKpunct.spa)) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJKspace.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjkpunct/CJKpunct.spa)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/CJKspace.sty
 Package: CJKspace 2021/10/16 3.8.0
-) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.bdg
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.bdg
 File: UTF8.bdg 2021/10/16 4.8.5
-) (d:/texlive/2026/texmf-dist/tex/latex/ctex/ctexspa.def
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/ctexspa.def
 File: ctexspa.def 2022/07/14 v2.5.10 Space info for CJKpunct (CTEX)
 )
 \ccwd=\dimen150
 \l__ctex_ccglue_skip=\skip51
 )
 \l__ctex_ziju_dim=\dimen151
- (d:/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
 Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
 \l__zhnum_scale_int=\count292
 \l__zhnum_tmp_int=\count293
- (d:/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg
 File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
 ))
 \l__ctex_heading_skip=\skip52
- (d:/texlive/2026/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese-article.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese-article.def
 File: ctex-scheme-chinese-article.def 2022/07/14 v2.5.10 Chinese scheme for article (CTEX)
- (d:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg
 File: ctex-name-utf8.cfg 2022/07/14 v2.5.10 Caption with encoding UTF-8 (CTEX)
-)) (d:/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-windows.def
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-windows.def
 File: ctex-fontset-windows.def 2022/07/14 v2.5.10 Windows fonts definition (CTEX)
-)) (d:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg
 File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
-) (d:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
- (d:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks19
-) (d:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count294
@@ -326,25 +326,25 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layouthoffset=\dimen158
 \Gm@layoutvoffset=\dimen159
 \Gm@dimlist=\toks20
-) (d:/texlive/2026/texmf-dist/tex/latex/physics/physics.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/physics/physics.sty
 Package: physics 
- (d:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
-) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip53
 
 For additional information on amsmath, use the `?' option.
-(d:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
- (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks21
 \ex@=\dimen160
-)) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen161
-) (d:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count297
@@ -394,31 +394,31 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \mathdisplay@stack=\toks25
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
-)) (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
- (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-)) (d:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (d:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
- (d:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (d:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
- (d:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen169
 \Gin@req@width=\dimen170
-) (d:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen171
 \lightrulewidth=\dimen172
@@ -437,9 +437,9 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count311
 \@lastruleclass=\count312
 \@thisrulewidth=\dimen183
-) (d:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
- (d:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/tools/array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \col@sep=\dimen184
 \ar@mcellbox=\box57
@@ -456,14 +456,14 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \TX@delta=\dimen190
 \TX@cols=\count313
 \TX@ftn=\toks27
-) (d:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count314
 \float@exts=\toks28
 \float@box=\box59
 \@float@everytoks=\toks29
 \@floatcapt=\box60
-) (d:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@headwidth=\skip58
 \f@nch@offset@elh=\skip59
@@ -480,61 +480,61 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthC=\skip70
 \f@nch@widthR=\skip71
 \@temptokenb=\toks30
-) (d:/texlive/2026/texmf-dist/tex/latex/abstract/abstract.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/abstract/abstract.sty
 Package: abstract 2009/06/08 v1.2a configurable abstracts
 \abstitleskip=\skip72
 \absleftindent=\skip73
 \absrightindent=\skip74
 \absparindent=\skip75
 \absparsep=\skip76
-) (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
 Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
- (d:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-) (d:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (d:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
- (d:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-) (d:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
- (d:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)) (d:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (d:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
 Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
- (d:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (d:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (d:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count315
-) (d:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count316
-) (d:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
 \@linkdim=\dimen191
 \Hy@linkcounter=\count317
 \Hy@pagecounter=\count318
- (d:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
 File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-) (d:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count319
- (d:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
 File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -548,15 +548,15 @@ Package hyperref Info: Backreferencing OFF on input line 4221.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4468.
 \c@Hy@tempcnt=\count320
- (d:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/url/url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4807.
 \XeTeXLinkMargin=\dimen192
- (d:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (d:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count321
@@ -574,25 +574,25 @@ Package hyperref Info: PDF/A mode OFF on input line 6114.
 \c@Hfootnote=\count324
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (d:/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
 File: hpdftex.def 2026-01-29 v7.01p Hyperref driver for pdfTeX
 \Fld@listcount=\count325
 \c@bookmark@seq@number=\count326
- (d:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (d:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
 \Hy@SectionHShift=\skip77
-) (d:/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/subfiles/subfiles.sty
 Package: subfiles 2020/11/14 v2.2 Multi-file projects (package)
- (d:/texlive/2026/texmf-dist/tex/latex/import/import.sty
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/import/import.sty
 Package: import 2020/04/01  v 6.2
-)) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.enc
+)) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.enc
 File: UTF8.enc 2021/10/16 4.8.5
-) (d:/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.chr
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/cjk/texinput/UTF8/UTF8.chr
 File: UTF8.chr 2021/10/16 4.8.5
 ) (./main.aux)
 \openout1 = `main.aux'.
@@ -714,7 +714,7 @@ LaTeX Font Info:    ... okay on input line 38.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-(d:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count327
 \scratchdimen=\dimen195
@@ -727,10 +727,10 @@ LaTeX Font Info:    ... okay on input line 38.
 \MPnumerator=\count331
 \makeMPintoPDFobject=\count332
 \everyMPtoPDFconversion=\toks32
-) (d:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+) (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (d:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
 Package hyperref Info: Link coloring OFF on input line 38.
@@ -739,37 +739,94 @@ Package hyperref Info: Link coloring OFF on input line 38.
 \openout3 = `main.out'.
 
 LaTeX Font Info:    Trying to load font information for C70+rm on input line 41.
- (d:/texlive/2026/texmf-dist/tex/latex/ctex/fd/c70rm.fd
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/ctex/fd/c70rm.fd
 File: c70rm.fd 2022/07/14 v2.5.10 Chinese font definition (CTEX)
 )
 LaTeX Font Info:    Trying to load font information for U+msa on input line 41.
- (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 41.
- (d:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+ (d:/Program Files/tex/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (./sections/part1-abstract.tex
 Package CJKpunct Info: use punctuation spaces for family 'rm' with punctstyle (quanjiao) on input line 4.
-) (./sections/part2-introduction.tex (d:/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
+) (./sections/part2-introduction.tex
+
+LaTeX Warning: Citation `xu2006' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Citation `moghaddam2022' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Citation `moghaddam2024' on page 1 undefined on input line 5.
+
+
+LaTeX Warning: Citation `moghaddam2022' on page 1 undefined on input line 7.
+
+
+LaTeX Warning: Citation `moghaddam2022' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `egashira1996' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `cao2001' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `ohbayashi2000' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `nakashima2002' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `nakashima2004' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `vetter2000' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `prang2004' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `rabiger2008' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `liu2019' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `wangjiong2008' on page 1 undefined on input line 9.
+
+
+LaTeX Warning: Citation `zhangxj2022' on page 1 undefined on input line 9.
+
+(d:/Program Files/tex/texlive/2026/texmf-dist/tex/generic/ctex/zhmap/ctex-zhmap-windows.tex
 File: ctex-zhmap-windows.tex 2022/07/14 v2.5.10 Windows font map loader for pdfTeX and DVIPDFMx (CTEX)
-{d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{UGBK.sfd}{Unicode.sfd}) [1
+{d:/Program Files/tex/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{UGBK.sfd}{Unicode.sfd}) [1
 
 ]
-Overfull \hbox (9.68558pt too wide) in paragraph at lines 17--18
-\C70/rm/m/n/12/60 R\OT1/cmr/m/n/12 [Wang1994]|\C70/rm/m/n/12/ff ^^L| \OT1/cmr/m/n/12 Tang \C70/rm/m/n/12/7b I \C70/rm/m/n/12/63 Ð \C70/rm/m/n/12/51 ú \C70/rm/m/n/12/57 ( \C70/rm/m/n/12/91 Í \C70/rm/m/n/12/53 à : \C70/rm/m/n/12/5f : \C70/rm/m/n/12/52 6 \C70/rm/m/n/12/8d ( \C70/rm/m/n/12/91 Ï \C70/rm/m/n/12/5b ˆ \C70/rm/m/n/12/60 R \C70/rm/m/n/12/76 „ \C70/rm/m/n/12/53 J \C70/rm/m/n/12/5b ˆ \C70/rm/m/n/12/60 R \C70/rm/m/n/12/65 ¹ \C70/rm/m/n/12/6c Õ\OT1/cmr/m/n/12 [TangHS2003]|\C70/rm/m/n/12/ff ^^L| \OT1/cmr/m/n/12 Chandar
- []
+
+LaTeX Warning: Citation `tang2014' on page 2 undefined on input line 13.
 
 
-Overfull \hbox (42.99117pt too wide) in paragraph at lines 17--18
-\C70/rm/m/n/12/59 ^^M \C70/rm/m/n/12/67 B \C70/rm/m/n/12/76 „ \C70/rm/m/n/12/8f Ð \C70/rm/m/n/12/52 ¨ \C70/rm/m/n/12/87 º \C70/rm/m/n/12/67 F \C70/rm/m/n/12/51 à \C70/rm/m/n/12/4f U|\C70/rm/m/n/12/ff ^^L| \C70/rm/m/n/12/57 ( \C70/rm/m/n/12/4f Ý \C70/rm/m/n/12/8b Á \C70/rm/m/n/12/7f Q \C70/rm/m/n/12/68 < \C70/rm/m/n/12/8d ( \C70/rm/m/n/12/91 Ï \C70/rm/m/n/12/76 „ \C70/rm/m/n/12/54 ^^L \C70/rm/m/n/12/65 ö \C70/rm/m/n/12/83 · \C70/rm/m/n/12/5f — \C70/rm/m/n/12/4e † \C70/rm/m/n/12/8f ƒ \C70/rm/m/n/12/9a Ø \C70/rm/m/n/12/76 „ \C70/rm/m/n/12/7a z \C70/rm/m/n/12/95 ô \C70/rm/m/n/12/52 ^^F \C70/rm/m/n/12/8f ¨ \C70/rm/m/n/12/73 ‡\OT1/cmr/m/n/12 [Byeon2017,Casari2020]|\C70/rm/m/n/12/30 ^^B|
- []
+LaTeX Warning: Citation `patil2013' on page 2 undefined on input line 13.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 17--18
+LaTeX Warning: Citation `rabiger2012' on page 2 undefined on input line 13.
 
- []
 
+LaTeX Warning: Citation `zhang2019' on page 2 undefined on input line 13.
+
+
+LaTeX Warning: Citation `kovacevic2003' on page 2 undefined on input line 15.
+
+
+LaTeX Warning: Citation `yan2017' on page 2 undefined on input line 15.
+
+
+LaTeX Warning: Citation `yan2018' on page 2 undefined on input line 15.
+
+) (./sections/part3-theory-basis-method.tex
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -777,7 +834,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[2]) (./sections/part3-theory-basis-method.tex
+[2]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -790,6 +847,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 LaTeX Warning: Citation `ansysdynamic2024' on page 4 undefined on input line 66.
 
 
+LaTeX Warning: Citation `ansysdynamic2024' on page 4 undefined on input line 89.
+
+
+LaTeX Warning: Citation `menter1994' on page 4 undefined on input line 92.
+
+
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
 (fancyhdr)                \setlength{\headheight}{13.59999pt}.
@@ -797,12 +860,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [4]
-
-LaTeX Warning: Citation `ansysdynamic2024' on page 5 undefined on input line 89.
-
-
-LaTeX Warning: Citation `menter1994' on page 5 undefined on input line 92.
-
 
 LaTeX Warning: Citation `ansyssst2025' on page 5 undefined on input line 101.
 
@@ -868,18 +925,18 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 3A7A2AFF9D5C28F8058B632BE56732A9;1911.
  ) 
 Here is how much of TeX's memory you used:
- 17050 strings out of 467524
- 287112 string characters out of 5423188
- 699253 words of memory out of 5000000
- 45306 multiletter control sequences out of 15000+600000
- 700293 words of font info for 306 fonts, out of 8000000 for 9000
+ 17027 strings out of 467525
+ 290916 string characters out of 5413689
+ 703253 words of memory out of 5000000
+ 45284 multiletter control sequences out of 15000+600000
+ 700023 words of font info for 305 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 78i,12n,92p,1752b,488s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
-Output written on main.pdf (8 pages, 716399 bytes).
+ 78i,12n,92p,1978b,482s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/Program Files/tex/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (8 pages, 706224 bytes).
 PDF statistics:
- 791 PDF objects out of 1000 (max. 8388607)
- 548 compressed objects within 6 object streams
+ 786 PDF objects out of 1000 (max. 8388607)
+ 545 compressed objects within 6 object streams
  49 named destinations out of 1000 (max. 500000)
- 437 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 433 words of extra memory for PDF output out of 10000 (max. 10000000)
 
